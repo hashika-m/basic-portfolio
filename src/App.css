@@ -1,0 +1,132 @@
+/* HERO SECTION */
+.hero-section {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* background glow */
+.hero-bg::before,
+.hero-bg::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, #7c3aed, transparent);
+  filter: blur(120px);
+  animation: float 6s infinite alternate;
+}
+
+.hero-bg::before {
+  top: 10%;
+  left: 20%;
+}
+
+.hero-bg::after {
+  bottom: 10%;
+  right: 20%;
+}
+
+@keyframes float {
+  from { transform: translateY(0px); }
+  to { transform: translateY(40px); }
+}
+
+/* text above bg */
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Projects */
+#projects {
+  padding: 80px 0;
+}
+
+/* CARD */
+.project-card {
+  background: linear-gradient(135deg, #111827, #020617);
+  border-radius: 15px;
+  padding: 25px;
+  height: 100%;
+  min-height: 300px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(124, 58, 237, 0.3);
+}
+
+/* TITLE */
+.project-title {
+  color: #7c3aed;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* TECH TEXT */
+.project-card p {
+  color: #a1a1aa;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* DESCRIPTION */
+.project-desc {
+  color: #d1d5db;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+  padding: 80px 0;
+  background: #020617;
+  
+}
+
+/* TITLE */
+.contact-title {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: white;
+  font-weight: 600;
+}
+
+/* TEXT ITEMS */
+.contact-item {
+  color: #a1a1aa;
+  font-size: 16px;
+  margin: 10px 0;
+  transition: all 0.3s ease;
+}
+
+/* HIGHLIGHT TEXT */
+.contact-item span {
+  color: #7c3aed;
+  font-weight: 500;
+  
+}
+
+/* HOVER EFFECT */
+.contact-item:hover {
+  color: white;
+  transform: translateY(-2px);
+ 
+}
+
+/* OPTIONAL: clickable feel */
+.contact-item:hover span {
+  text-decoration: none;
+}
